@@ -1,16 +1,17 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://github.com/aaravkulshrestha?tab=repositories">
+    <img src="assets/cover.svg" width="100%" alt="Aarav Kulshrestha - Fate is just another system to reverse-engineer.">
+  </a>
+</p>
 
-<!--
-**aaravkulshrestha/aaravkulshrestha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/aaravkulshrestha/leadsieve">
+    <img src="assets/card-1.svg" width="32%" alt="LeadSieve - Stand: Golden Sieve. Checks every AI claim against its source.">
+  </a>
+  <a href="https://github.com/aaravkulshrestha/clipforge">
+    <img src="assets/card-2.svg" width="32%" alt="ClipForge - Stand: Phoenix Cut. Turns long videos into captioned vertical clips.">
+  </a>
+  <a href="https://github.com/aaravkulshrestha/sentiment-dashboard">
+    <img src="assets/card-3.svg" width="32%" alt="Sentiment Dashboard - Stand: Silver Edge. Classifies the sentiment of text.">
+  </a>
+</p>
