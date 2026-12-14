@@ -7,3 +7,7 @@
   <a href="https://github.com/aaravkulshrestha/clipforge"><img src="assets/card-2.svg" width="32%" alt="ClipForge - Stand: Phoenix Cut. Turns long videos into captioned vertical clips."></a>
   <a href="https://github.com/aaravkulshrestha/sentiment-dashboard"><img src="assets/card-3.svg" width="32%" alt="Sentiment Dashboard - Stand: Silver Edge. Classifies the sentiment of text."></a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/aaravkulshrestha/Cherry"><img src="assets/card-4.svg" width="32%" alt="Cherry (team project) - Stand: Emerald Pick. Shows sellers whether AI shoppers pick their product."></a>
+</p>
