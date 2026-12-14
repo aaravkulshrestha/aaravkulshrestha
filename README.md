@@ -10,4 +10,5 @@
 
 <p align="center">
   <a href="https://github.com/aaravkulshrestha/Cherry"><img src="assets/card-4.svg" width="32%" alt="Cherry (team project) - Stand: Emerald Pick. Shows sellers whether AI shoppers pick their product."></a>
+  <a href="https://github.com/aaravkulshrestha/DUO-Game"><img src="assets/card-5.svg" width="32%" alt="Decade Hunt (team project) - Stand: Time Catcher. A campus augmented-reality game."></a>
 </p>
