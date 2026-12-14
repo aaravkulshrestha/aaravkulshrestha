@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/projects.svg" width="72%" alt="Projects that stand out. Click a card to open the project.">
+</p>
+
+<p align="center">
   <a href="https://github.com/aaravkulshrestha/leadsieve"><img src="assets/card-1.svg" width="49%" alt="LeadSieve - Stand: Golden Sieve. Checks every AI claim against its source."></a>
   <a href="https://github.com/aaravkulshrestha/clipforge"><img src="assets/card-2.svg" width="49%" alt="ClipForge - Stand: Phoenix Cut. Turns long videos into captioned vertical clips."></a>
 </p>
